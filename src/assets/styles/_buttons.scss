@@ -1,0 +1,43 @@
+@import "./custom-variables.scss";
+
+/* Primary Button Gradient */
+.btn-primary-gradient {
+    background-image: linear-gradient(45deg, $blue, $indigo);
+    border: none;
+    color: #fff;
+
+    &:hover,
+    &:focus {
+        background-image: linear-gradient(45deg, darken($blue, 5%), darken($indigo, 5%));
+        color: #fff;
+    }
+
+    &:active {
+        background-image: linear-gradient(45deg, darken($blue, 10%), darken($indigo, 10%));
+        color: #fff;
+    }
+}
+
+/* Secondary Button Gradient */
+.btn-pink-gradient {
+    background-image: linear-gradient(45deg, $indigo, $pink);
+    border: none;
+    color: #fff;
+
+    &:hover,
+    &:focus {
+        background-image: linear-gradient(45deg, darken($indigo, 5%), darken($pink, 5%));
+        color: #fff;
+    }
+
+    &:active {
+        background-image: linear-gradient(45deg, darken($indigo, 10%), darken($pink, 10%));
+        color: #fff;
+    }
+}
+
+/* Optional global improvements */
+.btn {
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.12);
+    transition: 0.25s ease;
+}

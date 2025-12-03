@@ -1,0 +1,49 @@
+/* ----------------------------------
+  1. Define Custom SCSS Variables
+---------------------------------- */
+$enable-negative-margins: true;
+
+$theme3: #1e1f39;
+$theme4: #B2B3CF;
+$theme5: #83839A;
+$pink: #ea52ff;
+$blue: #0e218b;
+$darkblue: #061241;
+$indigo: #6610f2;
+$orange: #f0802c;
+
+$primary: $indigo;
+$info: #08d9f4;
+$gradient: linear-gradient(180deg, #0e218b, #492bd7);
+$placeholder-clr: $theme5;
+
+$body-color: #242424;
+$btn-border-radius: 60px;
+$input-border-color: $theme5;
+$input-border-radius: 0.30rem;
+// $font-size-base: 0.875rem;
+$font-family-base: "Inter", sans-serif;
+$btn-padding-x: 1rem;
+
+
+/* ----------------------------------
+  2. Import Bootstrap Core SCSS (in correct order)
+---------------------------------- */
+@import "~bootstrap/scss/functions";
+@import "~bootstrap/scss/variables"; // sets default vars like $indigo, $blue
+@import "~bootstrap/scss/mixins";
+
+/* ----------------------------------
+  3. Extend Theme Colors and Utilities (BEFORE importing utilities)
+---------------------------------- */
+$theme-colors: map-merge($theme-colors,
+    (
+      "pink": $pink,
+      "blue": $blue,
+      "darkblue": $darkblue,
+      "indigo": $indigo,
+      "orange": $orange,
+      "theme3": $theme3,
+      "theme4": $theme4,
+      "theme5": $theme5,
+    ));

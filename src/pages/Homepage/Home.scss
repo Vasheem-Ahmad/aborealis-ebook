@@ -1,0 +1,129 @@
+@import "../../assets/styles/custom-variables.scss";
+
+.text-gradient {
+    -webkit-text-fill-color: transparent;
+    // background: linear-gradient(to right, rgba($orange, 0.6), $indigo) text;
+    background: linear-gradient(to right, $pink 30%, $info 70%) text;
+}
+
+.text-gradient2 {
+    -webkit-text-fill-color: transparent;
+    background: linear-gradient(to right, rgb(243, 68, 145) 30%, rgb(252, 194, 87) 50%) text;
+}
+
+// Added this to prevent section cropping on section scroll
+.home-page section {
+    scroll-margin-top: 65px;
+    /* Adjust based on Navbar height */
+}
+
+.home-page {
+    background-color: $darkblue;
+    color: $white;
+}
+
+// Hero Main Banner Section CSS
+.hero-banner-section {
+    min-height: 78vh;
+    position: relative;
+
+    .carousel-item:before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 1;
+    }
+
+    .carousel-item img {
+        height: 80vh;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .carousel-caption {
+        top: 50%;
+        left: 50%;
+        bottom: initial;
+        transform: translate(-50%, -50%);
+        max-width: 850px;
+        width: 100%;
+    }
+
+    .carousel-caption .title {
+        line-height: normal;
+    }
+}
+
+// About Us Section CSS
+.about-section, .feature-section {
+    background-image: url('../../assets/images/feature-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+// Plateforms Highlight Section CSS 
+.plateform-highlights-section {
+    background-image: url('../../assets/images/banner-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+
+    .item-wrapper {
+        border: 1px solid rgba($pink, 0.25);
+
+        &:hover {
+            border: 1px solid $pink;
+        }
+    }
+}
+
+// How It Works Section CSS
+.how-it-works-section {
+    .item-wrapper {
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+
+        &.step-1 {
+            background-image: url('../../assets/images/step-bg1.png');
+        }
+
+        &.step-2 {
+            background-image: url('../../assets/images/step-bg2.png');
+        }
+
+        &.step-3 {
+            background-image: url('../../assets/images/step-bg3.png');
+        }
+    }
+}
+
+
+// Get In Touch Section CSS
+.ready-to-build-section {
+    background: url('../../assets/images/practice-together.jpg') no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+// Common Bounce Animation CSS
+.animate-bounce-effect {
+    animation: bounce 2s infinite;
+
+    @keyframes bounce {
+
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-8px);
+        }
+    }
+}
